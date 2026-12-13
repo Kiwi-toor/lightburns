@@ -14,8 +14,11 @@ A World of Warcraft: Forever addon for Undead paladins: the Light you wield burn
 
 ## Commands
 
-- `/lightburns` turns it on or off (remembered between sessions)
+- `/lightburns on` / `/lightburns off` (remembered between sessions)
 - `/lightburns test` triggers a reaction right away
+- `/lightburns chance <0-100>` sets the chance per Holy cast (default 35)
+- `/lightburns cooldown <seconds>` sets the minimum time between reactions (default 30)
+- `/lightburns` on its own shows help
 
 ## Install
 
@@ -28,7 +31,8 @@ From a clone on macOS: `./install.sh` (set `WOW_ADDONS` if your AddOns folder is
 The tests run the addon against a stubbed WoW API, no game needed:
 
 ```
-lua tests/run.lua
+luajit tests/run.lua   # Lua 5.1, like the game
+luacheck LightBurns
 ```
 
 ## License

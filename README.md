@@ -1,3 +1,5 @@
+<img src="logo/logo-400.png" width="96" align="right" alt="LightBurns logo">
+
 # LightBurns
 
 A World of Warcraft: Forever addon for Undead paladins: the Light you wield burns you.

@@ -1,0 +1,6 @@
+## Interface: 11509, 16001
+## Title: LightBurns
+## Notes: Undead paladins flinch when their Holy spells burn them.
+## Version: 1.0.0
+## SavedVariables: LightBurnsDB
+LightBurns.lua

@@ -34,7 +34,3 @@ The tests run the addon against a stubbed WoW API, no game needed:
 luajit tests/run.lua   # Lua 5.1, like the game
 luacheck LightBurns
 ```
-
-## License
-
-MIT
